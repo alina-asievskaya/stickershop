@@ -1,0 +1,103 @@
+.cta-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .cta-toggle {
+    background-color: #ff5a5f;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 0.5s ease forwards;
+  }
+  
+  .cta-popup {
+    background: rgb(243, 243, 243);
+    border-radius: 20px;
+    padding: 25px 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    max-width: 280px;
+    animation: slideIn 0.3s ease forwards;
+    position: relative;
+  }
+  
+  .cta-close {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    background: none;
+    border: none;
+    font-size: 1.3rem;
+    color: #666;
+    cursor: pointer;
+  }
+  
+  .cta-popup h3 {
+    font-size: 1.2rem;
+    color: #ff4343;
+    margin-bottom: 10px;
+  }
+  
+  .cta-popup p {
+    font-size: 0.95rem;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.4;
+  }
+  
+  .cta-popup .highlight {
+    font-weight: bold;
+    color: #ff5a5f;
+  }
+  
+  .cta-popup .cta-button {
+    background: white;
+    color: #ff5a5f;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .cta-popup .cta-button:hover {
+    transform: translateY(-2px);
+  }
+  
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @media (max-width: 768px) {
+    .cta-widget {
+      right: 10px;
+      bottom: 10px;
+    }
+  
+    .cta-popup {
+      max-width: 90vw;
+    }
+  }
+  
